@@ -4,4 +4,10 @@ cache
 deployments/*.json
 circuits/build
 packages/**/dist
+typechain-types
+.DS_Store
+.env
+.npm
+.cargo
+Library
 *.log
